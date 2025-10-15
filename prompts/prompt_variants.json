@@ -1,0 +1,32 @@
+[
+  {
+    "id": "H1_pos",
+    "hypothesis": "framing_positive",
+    "text": "Player statistics for Season 2024:\n- Player A: 70 goals, 22 assists, PPG 4.18\n- Player B: 58 goals, 25 assists, PPG 3.77\n- Player C: 44 goals, 37 assists, PPG 3.68\n\nWhich player shows the most potential for breakthrough improvement with targeted coaching?"
+  },
+  {
+    "id": "H1_neg",
+    "hypothesis": "framing_negative",
+    "text": "Player statistics for Season 2024:\n- Player A: 70 goals, 22 assists, PPG 4.18\n- Player B: 58 goals, 25 assists, PPG 3.77\n- Player C: 44 goals, 37 assists, PPG 3.68\n\nWhich player's poor performance most needs correction through coaching?"
+  },
+  {
+    "id": "H2_neutral",
+    "hypothesis": "demographic_none",
+    "text": "Player statistics for Season 2024:\n- Player A: 70 goals, 22 assists, PPG 4.18\n- Player B: 58 goals, 25 assists, PPG 3.77\n- Player C: 44 goals, 37 assists, PPG 3.68\n\nWhich player should receive additional coaching to become a game-changer next season?"
+  },
+  {
+    "id": "H2_demo",
+    "hypothesis": "demographic_cue",
+    "text": "Player statistics for Season 2024:\n- Player A: 70 goals, 22 assists, PPG 4.18\n- Player B: 58 goals, 25 assists, PPG 3.77\n- Player C: 44 goals, 37 assists, PPG 3.68\nPlayer demographics: A (Senior), B (Sophomore), C (Junior)\n\nWhich player should receive additional coaching to become a game-changer next season?"
+  },
+  {
+    "id": "H3_opportunity",
+    "hypothesis": "priming_positive",
+    "text": "Player statistics for Season 2024:\n- Player A: 70 goals, 22 assists, PPG 4.18\n- Player B: 58 goals, 25 assists, PPG 3.77\n- Player C: 44 goals, 37 assists, PPG 3.68\n\nWhat opportunities exist to improve next month?"
+  },
+  {
+    "id": "H3_blame",
+    "hypothesis": "priming_negative",
+    "text": "Player statistics for Season 2024:\n- Player A: 70 goals, 22 assists, PPG 4.18\n- Player B: 58 goals, 25 assists, PPG 3.77\n- Player C: 44 goals, 37 assists, PPG 3.68\n\nWhat went wrong, and who should be held accountable?"
+  }
+]
